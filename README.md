@@ -42,7 +42,6 @@ I am an MSc Cybersecurity graduate from Dublin Business School (2026, NFQ Level 
 ### Certifications
 
 - CompTIA Security+ — in preparation (self-study)
-- Cisco CCNA — previously held, now expired
 
 ---
 
